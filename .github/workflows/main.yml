@@ -18,7 +18,7 @@ jobs:
       - name: Extract project ZIP
         run: |
           mkdir project
-          unzip -q IAN_CLEANER_Cloud_Build-1.zip -d project
+          unzip -q IAN_CLEANER_Cloud_Build.zip -d project
 
       - name: Setup Java
         uses: actions/setup-java@v4
